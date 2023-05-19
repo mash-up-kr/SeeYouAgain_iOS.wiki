@@ -1,4 +1,4 @@
-# SeeYouAgain SwiftUI+TCA Style Guide
+# SeeYouAgain SwiftUI TCA Style Guide
 
 
 🍡또보겠지🍡의 SwiftUI와 TCA 스타일가이드입니다.
