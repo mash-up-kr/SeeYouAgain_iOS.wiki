@@ -89,7 +89,7 @@
     if let data = functionWhichReturnsOptionalDataType(),
        let statusCode = data.functionWhichReturnsOptionalStatusCode() 
     else { 
-    	return 
+      return 
     }
     ```
     
@@ -97,9 +97,9 @@
     
     ```swift
     guard let data = functionWhichReturnsOptionalDataType(),
-    			let statusCode = data.functionWhichReturnsOptionalStatusCode() 
+          let statusCode = data.functionWhichReturnsOptionalStatusCode() 
     else { 
-    	return 
+      return 
     }
     ```
     
@@ -107,9 +107,9 @@
     
     ```swift
     guard let data = functionWhichReturnsOptionalDataType(),
-    			let statusCode = data.functionWhichReturnsOptionalStatusCode() 
+          let statusCode = data.functionWhichReturnsOptionalStatusCode() 
     else { 
-    	return 
+      return 
     }
     ```
     
@@ -224,11 +224,11 @@ struct MyStruct {
   let secondProperty: Int
   let thirdProperty: String
 	
-	init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
+  init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
     self.firstProperty = firstProperty
     self.secondProperty = secondProperty
     self.thirdProperty = thirdProperty
-	} 
+  } 
 }
 
 // Bad🙁
@@ -237,7 +237,7 @@ struct MyStruct {
     self.firstProperty = firstProperty
     self.secondProperty = secondProperty
     self.thirdProperty = thirdProperty
-	} 
+  } 
   
   let firstProperty: String
   let secondProperty: Int
@@ -254,11 +254,11 @@ struct MyStruct {
   let secondProperty: Int
   let thirdProperty: String
 	
-	init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
+  init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
     self.firstProperty = firstProperty
     self.secondProperty = secondProperty
     self.thirdProperty = thirdProperty
-	} 
+  } 
 }
 
 // Bad🙁
@@ -267,11 +267,11 @@ struct MyStruct {
   let firstProperty: String
   let thirdProperty: String
 	
-	init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
+  init(firstProperty: String, secondProperty: Int, thirdProperty: String) {
     self.firstProperty = firstProperty
     self.secondProperty = secondProperty
     self.thirdProperty = thirdProperty
-	} 
+  } 
 }
 ```
 
