@@ -1,7 +1,4 @@
-# SeeYouAgain SwiftUI TCA Style Guide
-
-
-🍡또보겠지🍡의 SwiftUI와 TCA 스타일가이드입니다.
+🍡또보겠지🍡의 Swift 스타일가이드입니다.
 
 ## 목차
 
@@ -186,12 +183,12 @@ let closure: ((Void) -> ())?
 ```swift
 // Good😊
 { a, b in
-	// doSomething
+    // doSomething
 }
 
 // Bad🙁
 { (a, b) in
-	// doSomething
+    // doSomething
 }
 ```
 
@@ -200,16 +197,16 @@ let closure: ((Void) -> ())?
 ```swift
 // Good😊
 { a, b in 
-	// doSomething()
+    // doSomething()
 }
 
 // Bad🙁
 { a: Int, b: Int in 
-	// do something
+    // doSomething()
 }
 
 { (a: Int, b: Int) in 
-	// do something
+    // doSomething()
 }
 ```
 
