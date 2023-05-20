@@ -32,7 +32,7 @@
     ```swift
     struct ContentView: View { 
       @State private var greeting = "hi"
-    	// doSomething()
+        // doSomething()
     }
     ```
     
