@@ -1,6 +1,4 @@
-### SeeYouAgain
-
-***
+#### SeeYouAgain
 
 - [Home](https://github.com/mash-up-kr/SeeYouAgain_iOS/wiki)
 - [Convention](https://github.com/mash-up-kr/SeeYouAgain_iOS/wiki/Convention)
