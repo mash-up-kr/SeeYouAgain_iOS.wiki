@@ -162,6 +162,24 @@ protocol Runnable {
 }
 ```
 
+### 액션
+
+- Inner action에 _접두사를 붙여 액션을 구분합니다.
+```swift
+public enum CustomAction: Equatable {
+  // MARK: - User Action
+  case buttonTapped:
+  
+  // MARK: - Inner Business Action
+  case _saveName(String)
+  case _updateId(String)
+  
+  // MARK: - Inner SetState Action
+  case _setName(String)
+  case _setId(String)
+}
+```
+
 ## 코드 스타일
 
 ### 클로저
